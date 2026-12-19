@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, ich bin Emin 👋
+
+Student der Wirtschaftsinformatik (1. Semester) am CAMPUS 02 in Graz.
+
+- 💻 Aktuell lerne ich: Java Grundlagen, Git & GitHub
+- 🛠️ Tools: IntelliJ IDEA, Git Bash
+- 📫 Kontakt: creminem05@gmail.com
 
 <!--
 **EminFlacko/EminFlacko** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
